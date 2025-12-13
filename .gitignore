@@ -1,0 +1,27 @@
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Environment variables
+.env
+tmp.env.add
+
+# Patch artifacts
+*.orig
+*.rej
+
+# Rust
+services/rust-iss/target/
+target/
+
+# PHP / Laravel
+vendor/
+node_modules/
+npm-debug.log
+yarn-error.log
+storage/*.key
+
+# IDE
+.idea/
+.vscode/
+*.swp
